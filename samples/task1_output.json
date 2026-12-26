@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "complaint": "Motor on conveyor 3 is sparking and tripping the breaker",
+    "category": "Electrical",
+    "priority": "High",
+    "reason": "Sparking motor and tripped breaker indicate a critical electrical fault.",
+    "created_at": "2026-12-26T04:46:25+00:00"
+  },
+  {
+    "id": 2,
+    "complaint": "Pump 2 has been vibrating more than usual since yesterday",
+    "category": "Mechanical",
+    "priority": "Medium",
+    "reason": "Increased vibration indicates potential mechanical issues such as misalignment or bearing wear.",
+    "created_at": "2026-12-26T04:46:27+00:00"
+  },
+  {
+    "id": 3,
+    "complaint": "Temperature sensor on boiler shows -40 C although the boiler is running",
+    "category": "Sensor",
+    "priority": "Medium",
+    "reason": "Temperature sensor is likely faulty, showing incorrect reading while the boiler is operational.",
+    "created_at": "2026-12-26T04:46:30+00:00"
+  },
+  {
+    "id": 4,
+    "complaint": "Something feels off near line 4",
+    "category": "Unknown",
+    "priority": "Low",
+    "reason": "Complaint is too vague to determine the issue.",
+    "created_at": "2026-12-26T04:46:31+00:00"
+  }
+]

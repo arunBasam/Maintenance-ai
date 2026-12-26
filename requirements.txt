@@ -1,0 +1,5 @@
+cohere
+pydantic>=2
+python-dotenv
+chromadb
+sentence-transformers

@@ -1,0 +1,62 @@
+
+=== Why is my pump making a rattling noise like gravel? ===
+
+Retrieved chunks:
+  [pumps#3] distance=0.277 (USED)
+    Centrifugal Pump Maintenance - Cavitation
+    A rattling noise like gravel, with unstable pressure, indicates cavitation. Check for a clogged suction strainer, a partly closed suction valve or low tank level.
+  [pumps#5] distance=0.482 (USED)
+    Centrifugal Pump Maintenance - Vibration
+    Likely causes are misalignment, impeller imbalance, loose foundation bolts or bearing wear. Tighten the bolts first, then check alignment.
+  [motors#2] distance=0.663 (skipped)
+    Electric Motor Maintenance - Bearing noise
+    A grinding or squealing sound points to poor lubrication or bearing wear. Grease to the maker's schedule. Replace the bearing if noise or heat persists.
+
+Answer: The rattling noise like gravel, along with unstable pressure, indicates cavitation in your centrifugal pump. This can be caused by a clogged suction strainer, a partly closed suction valve, or a low tank level. [pumps#3]
+
+=== My motor is overheating. What should I check? ===
+
+Retrieved chunks:
+  [motors#0] distance=0.41 (USED)
+    Electric Motor Maintenance - Overheating
+    Common causes are overload, blocked cooling vents, voltage imbalance and worn bearings.
+    Isolate and lock out power before inspection. Clean the vents, measure the current on all three phases and compare it with the nameplate rating.
+  [motors#1] distance=0.499 (USED)
+    Electric Motor Maintenance - Tripping breaker
+    Check for overload, a jammed load, or damaged insulation. Test insulation resistance with the motor isolated. Do not reset repeatedly without finding the cause.
+  [motors#2] distance=0.612 (USED)
+    Electric Motor Maintenance - Bearing noise
+    A grinding or squealing sound points to poor lubrication or bearing wear. Grease to the maker's schedule. Replace the bearing if noise or heat persists.
+
+Answer: When your motor is overheating, you should check for the following common causes: overload, blocked cooling vents, voltage imbalance, and worn bearings. Before inspection, isolate and lock out the power. Clean the vents, measure the current on all three phases, and compare it with the nameplate rating. [motors#0]
+
+=== What should I do if a 4-20 mA transmitter reads zero? ===
+
+Retrieved chunks:
+  [sensors#7] distance=0.376 (USED)
+    Industrial Sensor Troubleshooting - No signal from a 4-20 mA transmitter
+    A reading of 0 mA suggests a broken loop or lost power. Check the supply voltage, wiring continuity and fuses.
+  [sensors#6] distance=0.725 (skipped)
+    Industrial Sensor Troubleshooting - Drifting temperature readings
+    Compare with a calibrated reference thermometer. Check for loose terminals, moisture in the probe head and electrical noise. Recalibrate or replace the probe.
+  [sensors#8] distance=0.743 (skipped)
+    Industrial Sensor Troubleshooting - Proximity sensor false triggers
+    Check the sensing gap, metal debris on the face and loose mounting. Route signal cables away from motor power cables.
+
+Answer: If a 4-20 mA transmitter reads zero, it suggests a broken loop or lost power. You should check the supply voltage, wiring continuity, and fuses. [sensors#7]
+
+=== What is the warranty period for the compressor? ===
+
+Retrieved chunks:
+  [motors#2] distance=0.786 (skipped)
+    Electric Motor Maintenance - Bearing noise
+    A grinding or squealing sound points to poor lubrication or bearing wear. Grease to the maker's schedule. Replace the bearing if noise or heat persists.
+  [motors#0] distance=0.82 (skipped)
+    Electric Motor Maintenance - Overheating
+    Common causes are overload, blocked cooling vents, voltage imbalance and worn bearings.
+    Isolate and lock out power before inspection. Clean the vents, measure the current on all three phases and compare it with the nameplate rating.
+  [motors#1] distance=0.834 (skipped)
+    Electric Motor Maintenance - Tripping breaker
+    Check for overload, a jammed load, or damaged insulation. Test insulation resistance with the motor isolated. Do not reset repeatedly without finding the cause.
+
+Answer: Not found in the documents.

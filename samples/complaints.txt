@@ -1,0 +1,4 @@
+Motor on conveyor 3 is sparking and tripping the breaker
+Pump 2 has been vibrating more than usual since yesterday
+Temperature sensor on boiler shows -40 C although the boiler is running
+Something feels off near line 4
