@@ -52,4 +52,16 @@ The first 20 were used to refine the prompt, and all complaints are hand-written
 -> top 3 -> distance cut-off -> LLM answers from those chunks and cites them. All retrieved chunks are printed.
 
 ## Sample inputs and outputs
-Inputs are in `samples/`. Task 1 results from a real run with `command-a-03-2025` are in `samples/task1_output.json`.
+Inputs are in `samples/`. Outputs from real runs with `command-a-03-2025`:
+- Task 1: `samples/task1_output.json`
+- Task 4: `samples/task4_output.txt` (retrieved chunks, distances and answers)
+
+### Task 4 results
+All 4 sample questions behaved as expected: 3 were answered from the documents, and the
+compressor warranty question returned "Not found in the documents."
+
+Two further grounding checks gave the same reply:
+- "How often should I replace the pump oil?": no chunk passed the cut-off, so the model was not called.
+- "Which brand of grease should I use for motor bearings?": a related chunk was used, and the model did not invent a brand.
+
+The 0.65 distance cut-off was checked only on a few questions.
